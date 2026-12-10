@@ -1,0 +1,15 @@
+.local/
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+*.sqlite*
+*.db
+*.jsonl
+*.zst
+!fixtures/**/*.jsonl
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
